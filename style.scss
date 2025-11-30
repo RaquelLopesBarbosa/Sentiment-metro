@@ -1,17 +1,123 @@
 * {
-    font-family: sans-serif;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+};
+
+body {
+    background: linear-gradient(to right, red, orange, yellow, green, blue, aquamarine, #C8A2C8, purple, pink);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    transition: 1s ease;
 }
 
 main {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+
+    min-height: 93.1dvh;
 }
 
 div {
-    background-color: white;
-    padding: 10px;
-    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.6); 
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+    width: 35%;
+    max-width: 500px;
+    min-width: 280px;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#humor {
+    width: 80%;
+    max-width: 200px;
+    height: 45px;
+
+    border: solid #9ca3af 1px;
+    border-radius: 5px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 1s ease;
+}
+
+#mensagem {
+    text-align: center;
+
+    font-weight: bold;
+
+    padding: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+
+    transition: 1s ease;
+}
+
+#imagem {
+    width: 100%;
+    max-width: 350px;
+    aspect-ratio: 1/1;
+
+    border-radius: 10px;
+
+    object-fit: cover;
+
+    transition: 1s ease;
+}
+
+#btn {
+    width: 80%;
+    max-width: 200px;
+    height: 45px;
+
+    margin-top: 25px;
+
+    background-color: #0c0d0e;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    &:hover {
+        background-color: #4b1010;
+        transition: 0,3s;
+    }
+
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    div {
+        width: 90%;          
+        padding: 15px;
+    }
+
+    #imagem {
+        max-width: 250px;    
+        aspect-ratio: 1 / 1;
+    }
 }
